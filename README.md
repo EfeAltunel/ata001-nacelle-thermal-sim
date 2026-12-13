@@ -10,9 +10,9 @@ It simulates a full 19 minute mission (2 min hover, 15 min cruise, 2 min landing
 
 * **Quick check (Step 1):** Runs a simple 3-node lumped ODE to get a fast sanity check on peak temperatures and steady-state limits.
 
-* **2D simulation (Step 2):** Splits a cross-section of the nacelle into a 2D grid (`55 x 16`) to see where heat actually builds up around the motor, mount, ESC, and battery.
+* **2D simulation (Step 2):** Splits a crosssection of the nacelle into a 2D grid (`55 x 16`) to see where heat actually builds up around the motor, mount, ESC, and battery.
 
-* **Vent sweep:** Tests vent sizes from `0.00` to `3.00 cm²` and checks the trade-off between cooling the ESC and adding cruise drag (keeping drag under 5% and the cutout under 10% of the side wall).
+* **Vent sweep:** Tests vent sizes from `0.00` to `3.00 cm²` and checks the trade off between cooling the ESC and adding cruise drag (keeping drag under 5% and the cutout under 10% of the side wall).
 
 * **Uncertainty check:** Shifts 10 uncertain inputs (outside temp, weight, resistance, airflow, etc.) to see how reliable the results are instead of just trusting one exact number.
 
@@ -64,4 +64,4 @@ You can tweak weather, weight, mission times, vent sizes, and safety margins in 
 
 * `uav_thermal_dashboard.png` - generated plots from the latest run
 
-* `README.md` — this file
+* `README.md` - this file
