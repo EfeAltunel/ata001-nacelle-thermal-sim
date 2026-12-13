@@ -60,8 +60,8 @@ You can tweak weather, weight, mission times, vent sizes, and safety margins in 
 
 ## Files
 
-* `thermal_sim.py` — the simulation script
+* `thermal_sim.py` - the simulation script
 
-* `uav_thermal_dashboard.png` — generated plots from the latest run
+* `uav_thermal_dashboard.png` - generated plots from the latest run
 
 * `README.md` — this file
